@@ -1,0 +1,36 @@
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("/services/services-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.content {
+  max-width: 1000px;
+  width: 100%;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.content h1 {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.content p {
+  font-size: 18px;
+  color: #e5e7eb;
+}

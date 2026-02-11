@@ -1,0 +1,76 @@
+.hero {
+  position: relative;
+  z-index: 0;           /* keep below navbar */
+  min-height: 100vh;
+  width: 100%;
+  padding: 120px 24px 80px;  /* top padding for fixed navbar */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background-image: url("/hero/ro-bg.png");
+  background-size: cover;      /* cropped is OK */
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Text styles */
+.kicker {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 800;
+  color: white;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #e2e8f0;
+  max-width: 720px;
+  margin: 0 auto 32px;
+}
+
+.ctaRow {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.secondaryBtn {
+  background: rgba(255, 255, 255, 0.85);
+  color: #0f172a;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}

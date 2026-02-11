@@ -1,0 +1,35 @@
+.hero {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("/contact/contact-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.content {
+  max-width: 1000px;
+  padding: 0 24px;
+  text-align: left;
+}
+
+.content h1 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.content p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
