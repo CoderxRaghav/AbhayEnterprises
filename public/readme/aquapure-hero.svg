@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
+  <title id="title">AquaPure — clean water, thoughtfully delivered</title>
+  <desc id="description">A dark blue AquaPure banner with a glowing water drop, a purifier illustration, and gently animated water waves.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".55" stop-color="#0b2340"/>
+      <stop offset="1" stop-color="#071a2b"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#53e5ef"/>
+      <stop offset="1" stop-color="#2684ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6fbff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#7dd9ff" stop-opacity=".04"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="560" rx="28" fill="url(#background)"/>
+  <circle cx="1285" cy="210" r="180" fill="#087be8" opacity=".17" filter="url(#glow)"/>
+  <circle cx="1360" cy="275" r="105" fill="#22d3ee" opacity=".1" filter="url(#glow)"/>
+
+  <g opacity=".32" fill="none" stroke="#78b8e9">
+    <path d="M75 100h420" stroke-opacity=".18"/>
+    <path d="M75 108h270" stroke-opacity=".1"/>
+    <circle cx="1480" cy="92" r="3" fill="#8bdff4" stroke="none"/>
+    <circle cx="1435" cy="125" r="2" fill="#8bdff4" stroke="none"/>
+    <circle cx="1518" cy="157" r="2" fill="#8bdff4" stroke="none"/>
+  </g>
+
+  <g transform="translate(104 147)">
+    <rect width="102" height="34" rx="17" fill="#123d59" stroke="#256687"/>
+    <circle cx="18" cy="17" r="4" fill="#62e5ea"/>
+    <text x="32" y="22" fill="#b9e8f4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">AQUAPURE</text>
+  </g>
+
+  <text x="100" y="267" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Pure water.</text>
+  <text x="100" y="338" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2">Trusted service.</text>
+  <text x="104" y="386" fill="#a9bfd5" font-family="Arial, Helvetica, sans-serif" font-size="21">RO products, expert care, and local support for every home.</text>
+
+  <g transform="translate(105 431)" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing=".5">
+    <rect width="122" height="38" rx="19" fill="#1267c5"/>
+    <text x="61" y="24" fill="#ffffff" text-anchor="middle">Explore AquaPure</text>
+    <text x="139" y="24" fill="#93b9d8">Kanpur &amp; nearby areas</text>
+  </g>
+
+  <g transform="translate(1154 103)">
+    <circle cx="173" cy="171" r="143" fill="#0b73d2" opacity=".12"/>
+    <circle cx="173" cy="171" r="108" fill="none" stroke="#55c8ee" stroke-opacity=".2"/>
+    <circle cx="173" cy="171" r="83" fill="none" stroke="#55c8ee" stroke-opacity=".13"/>
+
+    <path d="M174 81c-25 34-48 59-48 88a48 48 0 0 0 96 0c0-29-23-54-48-88Z" fill="url(#water)"/>
+    <path d="M156 167c3-14 12-27 21-40" fill="none" stroke="#e1fbff" stroke-linecap="round" stroke-width="6" opacity=".75"/>
+    <circle cx="174" cy="169" r="65" fill="none" stroke="#baf8ff" stroke-opacity=".35" stroke-width="1.5"/>
+
+    <g transform="translate(285 148)">
+      <rect x="0" y="0" width="84" height="150" rx="18" fill="url(#glass)" stroke="#a9d8f3" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M13 25h58" stroke="#c0e5f7" stroke-opacity=".48"/>
+      <rect x="17" y="43" width="50" height="70" rx="10" fill="#0a2540" stroke="#62cfe7" stroke-opacity=".65"/>
+      <circle cx="42" cy="62" r="7" fill="#54e1e6"/>
+      <path d="M29 81h26M29 91h26M29 101h19" stroke="#8dc4e2" stroke-linecap="round" stroke-width="3" opacity=".75"/>
+      <path d="M33 150v14m18-14v14" stroke="#acd9ef" stroke-width="4" stroke-linecap="round"/>
+      <path d="M42 164h30" stroke="#acd9ef" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="url(#water)" stroke-linecap="round">
+    <path d="M0 495c160-34 255 33 410 0s265-33 420 0 270 33 425 0 220-34 345 0" opacity=".48" stroke-width="2">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-48 0;0 0" dur="12s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 518c150-28 260 27 410 0s280-27 430 0 275 27 425 0 225-27 335 0" opacity=".27" stroke-width="2">
+      <animateTransform attributeName="transform" type="translate" values="0 0;38 0;0 0" dur="15s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 541c160-18 280 18 440 0s275-18 435 0 260 18 420 0 205-18 305 0" opacity=".16" stroke-width="2"/>
+  </g>
+</svg>
